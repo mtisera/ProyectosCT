@@ -1,0 +1,6 @@
+txtFechaBuscaCura
+txtHoraBuscaCura
+
+
+txtFechaCierreSala
+txtHoraCierreSala

@@ -1,0 +1,19 @@
+arranca por recorrer el treview en loop for next. el q está chequeado lo manda a procesar
+Proceso 1
+1- Del tv encuentra el registro (record) correspondiente en el recordset 
+2- Copia todos los valores de los campos de ese record en una tabla temporal (vertical) - Hoja1 de "Changas 2017.xls"
+
+hasta acà se puede hacer en Access
+
+3- Llama a la rutina "CompletarLibro" 
+Proceso 2
+1- Carga en distintas variables los valores "base" (nro servicio, fecha fall, nombre fall, etc.). (Esto proviene de la tabla temp de Hoja1 (nueva)
+2- Abre el libro "Changas 2017" (esto pasa abrirse luego del paso 1)
+3- Carga en distintas variables los valores de cada changa ($) de la hoja "Base" del libro "Changas 2017.xls"
+Proceso 3
+4- Empieza a recorrer el rango "Nombres_Changas" (tabla temp. de Access)
+
+a partir de acá la tabla de Access no tiene incidencia
+
+5- Si en la col 4 de la tabla es <> de vacio => procesa
+6- Carga 3 valores de esta tabla en sus corresp. variables

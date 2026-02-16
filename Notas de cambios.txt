@@ -1,0 +1,17 @@
+cboTamañoAtaud
+lblTamañoAtaud 
+
+1 - cambiar header campo Mitabla
+
+
+ver que pasa con cboContextura
+
+-------------------------------
+
+Cambios 20/11/2023
+
+1-Agregar tabla tblAuxValoresP
+2-Agregar tabla tblAuxCantidades
+3-Agregar/cambiar nombres en tblAuxChicos
+4-Cambiar rutas!!! para q funcione bien (Sub Abre_Conexion()/Sub Operaciones_Click()/Sub CompletarLibro())
+

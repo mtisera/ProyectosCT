@@ -1,0 +1,355 @@
+[Root]
+Most Recent Package=Standard Setup Package LV
+Most Recent Deploy=Folder Deployment 1
+
+[Deploy|Folder Deployment 1|Root]
+Package=Standard Setup Package 1
+Handler=PDWizard.FolderDplySubWiz
+Folder=\\SERVER\allusers\sistware\PD
+
+
+[Package|Standard Setup Package 1|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Users\marco\Documents\Proyecto CT\Conexion - copia\Paquete
+
+[Package|Standard Setup Package 1|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Standard Setup Package 1|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Standard Setup Package 1|Files Found]
+
+[Package|Standard Setup Package 1|Files Released]
+
+[Package|Standard Setup Package 1|Missing Dependency Information]
+C:\Program Files (x86)\Microsoft Office\Office14\EXCEL.EXE=
+C:\Program Files (x86)\Microsoft Office\Office14\MSWORD.OLB=
+C:\Program Files (x86)\Common Files\System\ado\msado28.tlb=
+C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE14\ACEDAO.DLL=
+C:\Program Files (x86)\Microsoft Office\root\Office16\EXCEL.EXE=
+C:\Program Files (x86)\Microsoft Office\root\Office16\MSWORD.OLB=
+
+[Package|Standard Setup Package 1|Out-of-Date Dependency Information]
+
+[Package|Standard Setup Package 1|Files Added]
+c:\users\marco\documents\proyecto ct\conexion\datos.txt=
+c:\users\marco\documents\proyecto ct\conexion\delete (2).ico=
+c:\users\marco\documents\proyecto ct\conexion\edit.ico=
+c:\users\marco\documents\proyecto ct\conexion\mibase.accdb=
+c:\users\marco\documents\proyecto ct\conexion\mibaseref.accdb=
+c:\users\marco\documents\proyecto ct\conexion\new.ico=
+c:\users\marco\documents\proyecto ct\conexion\proceso changas.txt=
+c:\users\marco\documents\proyecto ct\conexion\save.ico=
+c:\users\marco\documents\proyecto ct\conexion\zoom_in.ico=
+c:\users\marco\documents\proyecto ct\conexion\zoom_out.ico=
+
+[Package|Standard Setup Package 1|Files Removed]
+c:\users\marco\documents\proyecto ct\conexion\mibaseref.accdb=
+c:\users\marco\documents\proyecto ct\conexion\delete (2).ico=
+c:\users\marco\documents\proyecto ct\conexion\edit.ico=
+c:\users\marco\documents\proyecto ct\conexion\new.ico=
+c:\users\marco\documents\proyecto ct\conexion\proceso changas.txt=
+c:\users\marco\documents\proyecto ct\conexion\save.ico=
+c:\users\marco\documents\proyecto ct\conexion\zoom_in.ico=
+c:\users\marco\documents\proyecto ct\conexion\zoom_out.ico=
+
+[Package|Standard Setup Package 1|Files In Project]
+C:\Windows\System32\msvbvm60.dll=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE14\ACEDAO.DLL=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado28.tlb=Yes
+C:\Windows\SysWOW64\mscomctl.OCX=Yes
+C:\Windows\SysWOW64\TabCtl32.Ocx=Yes
+C:\Windows\SysWOW64\mscomct2.ocx=Yes
+C:\Windows\SysWOW64\ComDlg32.OCX=Yes
+C:\Windows\SysWOW64\msmask32.ocx=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\Windows\System32\VB6STKIT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\Users\marco\Documents\Proyecto CT\Conexion\datos.txt=Yes
+C:\Users\marco\Documents\Proyecto CT\Conexion\delete (2).ico=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\edit.ico=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\MiBase.accdb=Yes
+C:\Users\marco\Documents\Proyecto CT\Conexion\MiBaseRef.accdb=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\new.ico=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\Proceso changas.txt=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\save.ico=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\zoom_in.ico=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\zoom_out.ico=No
+C:\Program Files (x86)\Microsoft Office\root\Office16\MSWORD.OLB=Yes
+C:\Program Files (x86)\Microsoft Office\root\Office16\EXCEL.EXE=Yes
+C:\Users\marco\Documents\Proyecto CT\Conexion - copia\Project1.exe=Yes
+
+[Package|Standard Setup Package 1|Configure Registry Files]
+Applicable=No
+
+[Package|Standard Setup Package 1|Configure Remote Servers]
+Applicable=No
+
+[Package|Standard Setup Package 1|Install Locations]
+C:\Users\marco\Documents\Proyecto CT\Conexion\Project1.exe=$(AppPath)
+C:\Windows\System32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE14\ACEDAO.DLL=$(WinSysPath)
+C:\Program Files (x86)\Common Files\System\ado\msado28.tlb=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Office\Office14\MSWORD.OLB=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Office\Office14\EXCEL.EXE=$(AppPath)
+C:\Windows\SysWOW64\mscomctl.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\TabCtl32.Ocx=$(WinSysPath)
+C:\Windows\SysWOW64\mscomct2.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\ComDlg32.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\msmask32.ocx=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\Windows\System32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion\datos.txt=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion\delete (2).ico=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion\edit.ico=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion\MiBase.accdb=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion\MiBaseRef.accdb=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion\new.ico=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion\Proceso changas.txt=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion\save.ico=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion\zoom_in.ico=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion\zoom_out.ico=$(AppPath)
+\\SERVER\allusers\sistware\PD\Support\Project1.exe=$(AppPath)
+C:\Program Files (x86)\Microsoft Office\root\Office16\MSWORD.OLB=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Office\root\Office16\EXCEL.EXE=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion - copia\Project1.exe=$(AppPath)
+
+[Package|Standard Setup Package 1|Configure Shared Files]
+Applicable=Yes
+C:\Users\marco\Documents\Proyecto CT\Conexion\Project1.exe=No
+C:\Program Files (x86)\Microsoft Office\Office14\EXCEL.EXE=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\datos.txt=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\delete (2).ico=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\edit.ico=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\MiBase.accdb=Yes
+C:\Users\marco\Documents\Proyecto CT\Conexion\MiBaseRef.accdb=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\new.ico=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\Proceso changas.txt=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\save.ico=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\zoom_in.ico=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\zoom_out.ico=No
+\\SERVER\allusers\sistware\PD\Support\Project1.exe=No
+C:\Program Files (x86)\Microsoft Office\root\Office16\EXCEL.EXE=No
+C:\Users\marco\Documents\Proyecto CT\Conexion - copia\Project1.exe=No
+
+[Package|Standard Setup Package 1|Distribution]
+Type=single
+Size=
+Title=FunUP
+
+[Package|Standard Setup Package 1|Package]
+PackageFolder=e:\FunUp
+ProjectFolder=C:\Users\marco\Documents\Proyecto CT\Conexion
+ServerSideCab=
+File1=e:\FunUp\setup.exe
+File2=e:\FunUp\Setup.Lst
+File3=e:\FunUp\Project1.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+[Package|Standard Setup Package 1|IconGroups]
+Group0=$(Programs)
+PrivateGroup0=-1
+Parent0=
+
+[Package|Standard Setup Package 1|$(Programs)]
+Icon1=Project1.exe
+Title1=FunUP
+StartIn1=$(AppPath)
+Key1=Icon3
+
+
+[Package|Standard Setup Package LV|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=d:\archive\StdPack1
+
+[Package|Standard Setup Package LV|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Standard Setup Package LV|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Standard Setup Package LV|Files Found]
+datos.txt=C:\Users\marco\Documents\Proyecto CT\Conexion - copia\datos.txt
+
+[Package|Standard Setup Package LV|Files Released]
+proceso changas.txt=
+mibaseref.accdb=
+
+[Package|Standard Setup Package LV|Missing Dependency Information]
+C:\Program Files (x86)\Microsoft Office\Office14\EXCEL.EXE=
+C:\Program Files (x86)\Microsoft Office\Office14\MSWORD.OLB=
+C:\Program Files (x86)\Common Files\System\ado\msado28.tlb=
+C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE14\ACEDAO.DLL=
+C:\Program Files (x86)\Microsoft Office\root\Office16\EXCEL.EXE=
+C:\Program Files (x86)\Microsoft Office\root\Office16\MSWORD.OLB=
+C:\Program Files (x86)\Microsoft Office\root\vfs\ProgramFilesCommonX86\Microsoft Shared\OFFICE16\ACEDAO.DLL=
+
+[Package|Standard Setup Package LV|Out-of-Date Dependency Information]
+
+[Package|Standard Setup Package LV|Files Added]
+datos.txt=
+delete (2).ico=
+edit.ico=
+mibase.accdb=
+mibaseref.accdb=
+new.ico=
+proceso changas.txt=
+save.ico=
+zoom_in.ico=
+zoom_out.ico=
+
+[Package|Standard Setup Package LV|Files Removed]
+c:\users\marco\documents\proyecto ct\conexion\mibaseref.accdb=
+c:\users\marco\documents\proyecto ct\conexion\delete (2).ico=
+c:\users\marco\documents\proyecto ct\conexion\edit.ico=
+c:\users\marco\documents\proyecto ct\conexion\new.ico=
+c:\users\marco\documents\proyecto ct\conexion\proceso changas.txt=
+c:\users\marco\documents\proyecto ct\conexion\save.ico=
+c:\users\marco\documents\proyecto ct\conexion\zoom_in.ico=
+c:\users\marco\documents\proyecto ct\conexion\zoom_out.ico=
+c:\users\marco\documents\proyecto ct\conexion\mibase.accdb=
+c:\users\marco\documents\proyecto ct\conexion - copia\delete (2).ico=
+c:\users\marco\documents\proyecto ct\conexion - copia\edit.ico=
+c:\users\marco\documents\proyecto ct\conexion - copia\mibase.accdb=
+c:\users\marco\documents\proyecto ct\conexion - copia\new.ico=
+c:\users\marco\documents\proyecto ct\conexion - copia\save.ico=
+c:\users\marco\documents\proyecto ct\conexion - copia\zoom_in.ico=
+c:\users\marco\documents\proyecto ct\conexion - copia\zoom_out.ico=
+
+[Package|Standard Setup Package LV|Files In Project]
+C:\Windows\System32\msvbvm60.dll=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado28.tlb=Yes
+C:\Windows\SysWOW64\mscomctl.OCX=Yes
+C:\Windows\SysWOW64\TabCtl32.Ocx=Yes
+C:\Windows\SysWOW64\mscomct2.ocx=Yes
+C:\Windows\SysWOW64\ComDlg32.OCX=Yes
+C:\Windows\SysWOW64\msmask32.ocx=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\Windows\System32\VB6STKIT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\Program Files (x86)\Microsoft Office\root\Office16\MSWORD.OLB=Yes
+C:\Program Files (x86)\Microsoft Office\root\Office16\EXCEL.EXE=Yes
+C:\Users\marco\Documents\Proyecto CT\Conexion - copia\FunUpv2.exe=Yes
+C:\Program Files (x86)\Microsoft Office\root\vfs\ProgramFilesCommonX86\Microsoft Shared\OFFICE16\ACEDAO.DLL=Yes
+C:\Users\marco\Documents\Proyecto CT\Conexion - copia\datos.txt=Yes
+C:\Users\marco\Documents\Proyecto CT\Conexion - copia\delete (2).ico=No
+C:\Users\marco\Documents\Proyecto CT\Conexion - copia\edit.ico=No
+C:\Users\marco\Documents\Proyecto CT\Conexion - copia\MiBase.accdb=No
+C:\Users\marco\Documents\Proyecto CT\Conexion - copia\new.ico=No
+C:\Users\marco\Documents\Proyecto CT\Conexion - copia\save.ico=No
+C:\Users\marco\Documents\Proyecto CT\Conexion - copia\zoom_in.ico=No
+C:\Users\marco\Documents\Proyecto CT\Conexion - copia\zoom_out.ico=No
+
+[Package|Standard Setup Package LV|Configure Registry Files]
+Applicable=No
+
+[Package|Standard Setup Package LV|Configure Remote Servers]
+Applicable=No
+
+[Package|Standard Setup Package LV|Install Locations]
+C:\Users\marco\Documents\Proyecto CT\Conexion\Project1.exe=$(AppPath)
+C:\Windows\System32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\Microsoft Shared\OFFICE14\ACEDAO.DLL=$(WinSysPath)
+C:\Program Files (x86)\Common Files\System\ado\msado28.tlb=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Office\Office14\MSWORD.OLB=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Office\Office14\EXCEL.EXE=$(AppPath)
+C:\Windows\SysWOW64\mscomctl.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\TabCtl32.Ocx=$(WinSysPath)
+C:\Windows\SysWOW64\mscomct2.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\ComDlg32.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\msmask32.ocx=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\Windows\System32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion\datos.txt=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion\delete (2).ico=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion\edit.ico=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion\MiBase.accdb=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion\MiBaseRef.accdb=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion\new.ico=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion\Proceso changas.txt=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion\save.ico=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion\zoom_in.ico=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion\zoom_out.ico=$(AppPath)
+\\SERVER\allusers\sistware\PD\Support\Project1.exe=$(AppPath)
+C:\Program Files (x86)\Microsoft Office\root\Office16\MSWORD.OLB=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Office\root\Office16\EXCEL.EXE=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion - copia\Project1.exe=$(AppPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion - copia\FunUpv2.exe=$(AppPath)
+C:\Program Files (x86)\Microsoft Office\root\vfs\ProgramFilesCommonX86\Microsoft Shared\OFFICE16\ACEDAO.DLL=$(WinSysPath)
+C:\Users\marco\Documents\Proyecto CT\Conexion - copia\datos.txt=$(AppPath)
+
+[Package|Standard Setup Package LV|Configure Shared Files]
+Applicable=Yes
+C:\Users\marco\Documents\Proyecto CT\Conexion\Project1.exe=No
+C:\Program Files (x86)\Microsoft Office\Office14\EXCEL.EXE=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\datos.txt=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\delete (2).ico=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\edit.ico=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\MiBase.accdb=Yes
+C:\Users\marco\Documents\Proyecto CT\Conexion\MiBaseRef.accdb=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\new.ico=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\Proceso changas.txt=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\save.ico=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\zoom_in.ico=No
+C:\Users\marco\Documents\Proyecto CT\Conexion\zoom_out.ico=No
+\\SERVER\allusers\sistware\PD\Support\Project1.exe=No
+C:\Program Files (x86)\Microsoft Office\root\Office16\EXCEL.EXE=No
+C:\Users\marco\Documents\Proyecto CT\Conexion - copia\Project1.exe=No
+C:\Users\marco\Documents\Proyecto CT\Conexion - copia\FunUpv2.exe=No
+C:\Users\marco\Documents\Proyecto CT\Conexion - copia\datos.txt=No
+
+[Package|Standard Setup Package LV|Distribution]
+Type=single
+Size=
+Title=FunUP
+
+[Package|Standard Setup Package LV|IconGroups]
+Group0=$(Programs)
+PrivateGroup0=-1
+Parent0=
+
+[Package|Standard Setup Package LV|$(Programs)]
+Icon1=Project1.exe
+Title1=FunUP
+StartIn1=$(AppPath)
+Key1=Icon3
+
+[Package|Standard Setup Package LV|Package]
+PackageFolder=d:\archive\StdPack1
+ProjectFolder=C:\Users\marco\Documents\Proyecto CT\Conexion - copia
+ServerSideCab=
+File1=d:\archive\StdPack1\setup.exe
+File2=d:\archive\StdPack1\Setup.Lst
+File3=d:\archive\StdPack1\FunUpv2.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz

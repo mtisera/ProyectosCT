@@ -1,0 +1,7 @@
+procedimiento cartelera:
+
+0-Hacer foto 4x4 del fallecido y guardarla en Z:\Fotos_Cartelera\ con el nombre nueva.png (si corresponde). Si no va foto, no hacer nada y saldrá la foto de una paloma de la paz.
+1-Hacer bien los pasos de Planilla Diaria para cargar los horarios de velatorios de un servicio (cargar bien turnos, fechas y horarios).
+2-Genera el archivo datos.txt en "C:\temp\"
+3-Genera un .bat de transmisión ftp en "C:\temp", se ejecuta en cmd y se borra de la carpeta automáticamente.
+4-presionar ctrl+F5 para refrescar la pagina (cartel)

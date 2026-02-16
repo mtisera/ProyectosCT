@@ -1,0 +1,3 @@
+Copied C:\Users\marco\Documents\Proyecto CT\Conexion\Package\setup.exe to \\SERVER\allusers\sistware\PD
+Copied C:\Users\marco\Documents\Proyecto CT\Conexion\Package\SETUP.LST to \\SERVER\allusers\sistware\PD
+Copied C:\Users\marco\Documents\Proyecto CT\Conexion\Package\Project1.CAB to \\SERVER\allusers\sistware\PD
